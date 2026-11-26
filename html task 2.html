@@ -1,0 +1,89 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 2 - Registration Form</title>
+</head>
+
+<body>
+
+    <h2>HTML Form in Table</h2>
+
+    <form>
+        <table border="1" width="80%" cellpadding="5">
+            <caption>Enter Information for Registration</caption>
+
+            <tr>
+                <td>Name:</td>
+                <td><input type="text" id="name" placeholder="Enter your name"></td>
+            </tr>
+
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" id="email" placeholder="Enter your email"></td>
+            </tr>
+
+            <tr>
+                <td>Password:</td>
+                <td><input type="password" id="password" placeholder="Enter password"></td>
+            </tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td>Hobbies:</td>
+                <td>
+                    <input type="checkbox" name="hobby" value="Reading"> Reading
+                    <input type="checkbox" name="hobby" value="Sports"> Sports
+                </td>
+            </tr>
+
+            <tr>
+                <td>City:</td>
+                <td>
+                    <select id="city">
+                        <option value="">Select City</option>
+                        <option value="Islamabad">Islamabad</option>
+                        <option value="Lahore">Lahore</option>
+                        <option value="Karachi">Karachi</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Address:</td>
+                <td>
+                    <textarea id="address" placeholder="Enter your address"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Submit">
+                    <input type="button" value="Reset" onclick="clearForm()">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+    <script>
+        function clearForm() {
+            document.querySelector("form").reset();
+            document.getElementById("name").value = "";
+            document.getElementById("email").value = "";
+            document.getElementById("password").value = "";
+            document.getElementById("city").selectedIndex = 0;
+            document.getElementById("address").value = "";
+        }
+    </script>
+
+</body>
+</html>
+```
